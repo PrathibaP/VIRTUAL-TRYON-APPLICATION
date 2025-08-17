@@ -1,9 +1,6 @@
 # WeAR
 Try clothes in AR.
 
-# Demo
-[Youtube Link](https://youtu.be/h1_UmH4Egpw)
-
 ## Problem Definition
 The problem is to create a mobile application based on AR that can be used by customers to visualize clothes on themselves. This application can be integrated with online shopping websites as an aid to customers who find it difficult to choose the right pattern and size of clothes. All the existing solutions use special hardware for depth sensing and user size and pose estimation. This type of solution cannot be used in an online shopping website as the user may not have the required hardware available with them. The application should be designed in such a way that it needs no external hardware and should be able to run on the user's smartphone with a camera.
 
@@ -25,10 +22,8 @@ The problem is to create a mobile application based on AR that can be used by cu
    2. Open the scene `MainScene`.
       - Navigate to `Assets/Scenes/SampleScene.unity` in the `Project` window.
       - Double click on the `SampleScene.unity` file to open it.
-   3. Start the server.
-      - Start the `WeAR-Server` from [this](https://github.com/ojasskapre/WeAR-Server) repo.
-      - Enter the server URL in this app over [here](https://github.com/murtaza98/WeAR/blob/ab6f4173a0700960f17d08d88b76ff62a4333a34/Assets/Scripts/Credentials.cs#L7) and [here](https://github.com/murtaza98/WeAR/blob/ab6f4173a0700960f17d08d88b76ff62a4333a34/Assets/Scripts/Credentials.cs#L8). 
-   4. Build for Android
+  
+   3. Build for Android
       - Select the File > Build Settings menu option.
       - Select Android in the Platform list.
       - Click Switch Platform to select Android as the target platform.
